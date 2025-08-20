@@ -1,0 +1,10 @@
+# Ignore build outputs
+*.deb
+
+# Ignore temporary editor files
+*~
+*.swp
+
+# Ignore logs or cache
+*.log
+__pycache__/
