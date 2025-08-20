@@ -1,0 +1,9 @@
+Package: kali-linux-mobile
+Version: 1.0
+Section: metapackages
+Priority: optional
+Architecture: all
+Depends: nmap, netcat-traditional, tcpdump, aircrack-ng, hydra, john, metasploit-framework, apktool, sqlmap
+Maintainer: YourName <you@example.com>
+Description: Custom Kali Linux mobile metapackage for OPPO A18 (CPH2591)
+ This metapackage installs essential Kali tools optimized for ARM mobile devices.
