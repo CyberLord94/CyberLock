@@ -20,3 +20,6 @@ It installs only the essential penetration testing and reverse engineering tools
    sudo apt install dpkg-dev
 cd ~/kali-linux-mobile
 dpkg-deb --build kali-linux-mobile
+
+#ok
+
